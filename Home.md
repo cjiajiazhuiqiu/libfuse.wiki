@@ -1,3 +1,4 @@
+[Author: Nikolaus Rath]
 If you find outdated information, feel free to correct it.
 
 **limit-fs**
